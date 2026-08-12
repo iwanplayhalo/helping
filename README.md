@@ -24,5 +24,3 @@ Without the keys set, the app still runs — it shows a placeholder instead of t
 - `lib/categories.ts` — the assistance categories and their Places search queries; add a category here without touching component code
 - `lib/places.ts`, `lib/geocode.ts`, `lib/cache.ts` — Places/Geocoding API clients and an in-memory TTL cache keyed by rounded coordinates, so panning the map doesn't re-hit the (metered) Places API on every render
 - `components/` — `MapView` (clustered markers), `FilterChips`, `LocationBar`, `UrgentButton`, `ResourceBottomSheet`
-
-See `.claude/plans/` in the parent Claude session (or ask) for the full phased build plan and what's deliberately deferred (eligibility filtering, community verification, application assistance).
